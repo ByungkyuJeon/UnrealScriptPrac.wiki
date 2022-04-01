@@ -1,5 +1,7 @@
 ### Useful UnrealScript IDE
 
+
+
 1. VisualStudio 10.0 + nFringe 1.0/1.2
 
    - Activation of license currently not working
