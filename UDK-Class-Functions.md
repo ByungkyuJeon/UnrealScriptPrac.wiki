@@ -2,7 +2,7 @@
 
 ***
 
-### Timer _(line 1935 ~ 2018)_
+### Timer _(line 1935 ~ 2018)_  
 
 1. **SetTimer** : 타이머 세팅
 
@@ -13,9 +13,9 @@ native(280) final function SetTimer(float InRate, optional bool inbLoop, optiona
 
 - 기본 타이머 함수 이름 : Timer
 - InRate 이 0.f일 시 효율적으로 타이머 종료
-
+  
 ***
-
+  
 2. **ClearTimer** : 타이머 종료
 
 Definition : 
