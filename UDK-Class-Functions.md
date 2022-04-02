@@ -1,10 +1,10 @@
-## UDK Class Functions
+# UDK Class Functions
 
 ***
 
-### Actor.uc
+## Actor.uc
 
-> Timer _(line 1935 ~ 2018)_
+### Timer _(line 1935 ~ 2018)_
 
 1. **SetTimer** : 타이머 세팅
 
