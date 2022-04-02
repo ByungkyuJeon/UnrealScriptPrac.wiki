@@ -21,7 +21,7 @@ native(280) final function SetTimer(float InRate, optional bool inbLoop, optiona
 2. ClearTimer : 타이머 종료
 
 `
-// Definition
+// Definition \n
 native final function ClearTimer(optional Name inTimerFunc='Timer', optional Object inObj);
 `
 
