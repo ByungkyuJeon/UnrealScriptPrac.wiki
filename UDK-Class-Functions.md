@@ -2,11 +2,11 @@
 
 ***
 
-- Actor.uc
+### Actor.uc
 
 > Timer _(line 1935 ~ 2018)_
 
-1. SetTimer : 타이머 세팅
+1. **SetTimer** : 타이머 세팅
 
 ```
 // Definition
@@ -18,7 +18,7 @@ native(280) final function SetTimer(float InRate, optional bool inbLoop, optiona
 
 ***
 
-2. ClearTimer : 타이머 종료
+2. **ClearTimer** : 타이머 종료
 
 ```
 // Definition
@@ -29,7 +29,7 @@ native final function ClearTimer(optional Name inTimerFunc='Timer', optional Obj
 
 ***
 
-3. ClearAllTimers : 모든 타이머 한번에 종료
+3. **ClearAllTimers** : 모든 타이머 한번에 종료
 
 ```
 // Definition
@@ -38,7 +38,7 @@ native final function ClearAllTimers(optional Object inObj);
 
 ***
 
-4. PauseTimer : 지정 타이머 일시정지
+4. **PauseTimer** : 지정 타이머 일시정지
 
 ```
 // Definition
@@ -47,7 +47,7 @@ native final function PauseTimer( bool bPause, optional Name inTimerFunc='Timer'
 
 ***
 
-5. IsTimerActive : 타이머 활성 상태 체크
+5. **IsTimerActive** : 타이머 활성 상태 체크
 
 ```
 // Definition
@@ -56,7 +56,7 @@ native final function bool IsTimerActive(optional Name inTimerFunc='Timer', opti
 
 ***
 
-6. GetTimerCount : 지정 타이머의 현재 카운트 체크
+6. **GetTimerCount** : 지정 타이머의 현재 카운트 체크
 
 ```
 // Definition
@@ -67,7 +67,7 @@ native final function float GetTimerCount(optional Name inTimerFunc='Timer', opt
 
 ***
 
-7. GetTimerRate : 지정 타이머 Rate 
+7. **GetTimerRate** : 지정 타이머 Rate 
 
 ```
 // Definition
@@ -78,7 +78,7 @@ native final function float GetTimerRate(optional name TimerFuncName = 'Timer', 
 
 ***
 
-8. GetRemainingTimeForTimer : 지정 타이머 남은 카운트 체크
+8. **GetRemainingTimeForTimer** : 지정 타이머 남은 카운트 체크
 
 ```
 // Definition
@@ -99,7 +99,7 @@ simulated final function float GetRemainingTimeForTimer(optional name TimerFuncN
 
 ***
 
-9. ModifyTimerTimeDilation : 타이머 Rate 변경
+9. **ModifyTimerTimeDilation** : 타이머 Rate 변경
 
 ```
 // Definition
@@ -108,7 +108,7 @@ native final function ModifyTimerTimeDilation( const name TimerName, const float
 
 ***
 
-10. ResetTimerTimeDilation : 타이머 Rate 1.f로 초기화
+10. **ResetTimerTimeDilation** : 타이머 Rate 1.f로 초기화
 
 ```
 // Definition
