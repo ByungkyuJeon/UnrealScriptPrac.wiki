@@ -6,8 +6,8 @@
 
 1. **SetTimer** : 타이머 세팅
 
+Definition : 
 ```
-// Definition
 native(280) final function SetTimer(float InRate, optional bool inbLoop, optional Name inTimerFunc='Timer', optional Object inObj);
 ```
 
@@ -18,8 +18,8 @@ native(280) final function SetTimer(float InRate, optional bool inbLoop, optiona
 
 2. **ClearTimer** : 타이머 종료
 
+Definition : 
 ```
-// Definition
 native final function ClearTimer(optional Name inTimerFunc='Timer', optional Object inObj);
 ```
 
@@ -29,8 +29,8 @@ native final function ClearTimer(optional Name inTimerFunc='Timer', optional Obj
 
 3. **ClearAllTimers** : 모든 타이머 한번에 종료
 
+Definition : 
 ```
-// Definition
 native final function ClearAllTimers(optional Object inObj);
 ```
 
@@ -38,8 +38,8 @@ native final function ClearAllTimers(optional Object inObj);
 
 4. **PauseTimer** : 지정 타이머 일시정지
 
+Definition : 
 ```
-// Definition
 native final function PauseTimer( bool bPause, optional Name inTimerFunc='Timer', optional Object inObj );
 ```
 
@@ -47,8 +47,8 @@ native final function PauseTimer( bool bPause, optional Name inTimerFunc='Timer'
 
 5. **IsTimerActive** : 타이머 활성 상태 체크
 
+Definition : 
 ```
-// Definition
 native final function bool IsTimerActive(optional Name inTimerFunc='Timer', optional Object inObj);
 ```
 
@@ -56,8 +56,8 @@ native final function bool IsTimerActive(optional Name inTimerFunc='Timer', opti
 
 6. **GetTimerCount** : 지정 타이머의 현재 카운트 체크
 
+Definition : 
 ```
-// Definition
 native final function float GetTimerCount(optional Name inTimerFunc='Timer', optional Object inObj);
 ```
 
@@ -67,8 +67,8 @@ native final function float GetTimerCount(optional Name inTimerFunc='Timer', opt
 
 7. **GetTimerRate** : 지정 타이머 Rate 
 
+Definition : 
 ```
-// Definition
 native final function float GetTimerRate(optional name TimerFuncName = 'Timer', optional Object inObj);
 ```
 
@@ -78,8 +78,8 @@ native final function float GetTimerRate(optional name TimerFuncName = 'Timer', 
 
 8. **GetRemainingTimeForTimer** : 지정 타이머 남은 카운트 체크
 
+Definition : 
 ```
-// Definition
 simulated final function float GetRemainingTimeForTimer(optional name TimerFuncName = 'Timer', optional Object inObj)
 {
 	local float Count, Rate;
@@ -99,8 +99,8 @@ simulated final function float GetRemainingTimeForTimer(optional name TimerFuncN
 
 9. **ModifyTimerTimeDilation** : 타이머 Rate 변경
 
+Definition : 
 ```
-// Definition
 native final function ModifyTimerTimeDilation( const name TimerName, const float InTimerTimeDilation, optional Object inObj );
 ```
 
@@ -108,8 +108,8 @@ native final function ModifyTimerTimeDilation( const name TimerName, const float
 
 10. **ResetTimerTimeDilation** : 타이머 Rate 1.f로 초기화
 
+Definition : 
 ```
-// Definition
 native final function ResetTimerTimeDilation( const name TimerName, optional Object inObj );
 ```
 
