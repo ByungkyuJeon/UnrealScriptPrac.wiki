@@ -159,7 +159,7 @@ simulated final function float GetRemainingTimeForTimer(optional name TimerFuncN
 
 <br>
 
-> **ModifyTimerTimeDilation** : 타이머 Rate 변경
+> **ModifyTimerTimeDilation** : 타이머 Dilation 변경
 
 <br>
 
@@ -174,7 +174,7 @@ native final function ModifyTimerTimeDilation( const name TimerName, const float
 
 <br>
 
-> **ResetTimerTimeDilation** : 타이머 Rate 1.f로 초기화
+> **ResetTimerTimeDilation** : 타이머 Dilation 1.f로 초기화
 
 <br>
 
@@ -188,3 +188,5 @@ native final function ResetTimerTimeDilation( const name TimerName, optional Obj
 ***
 
 <br>
+
+# Sound
