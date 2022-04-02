@@ -1,8 +1,6 @@
-# UDK Class Functions
+## Actor.uc
 
 ***
-
-## Actor.uc
 
 ### Timer _(line 1935 ~ 2018)_
 
